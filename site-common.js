@@ -168,7 +168,8 @@
 
   const footer = document.createElement('footer');
   footer.className = 'footer';
-  footer.innerHTML = '<p class="footer__text">Copyright \u00a9 2025 \u2014 All Rights Reserved.</p>';
+  footer.innerHTML = '<p class="footer__text">Copyright \u00a9 2025 \u2014 All Rights Reserved.</p>' +
+    '<p class="footer__links"><a href="/privacy">Privacy Policy</a> \u00b7 <a href="/sms-terms">Texting Terms</a></p>';
   document.body.appendChild(footer);
 
   /* Load social links & footer text from Settings */

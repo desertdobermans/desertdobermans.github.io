@@ -368,6 +368,17 @@ ul {
   letter-spacing: 1px;
 }
 
+.footer__links {
+  margin-top: 10px;
+  color: var(--color-white);
+  font-size: 0.8rem;
+}
+
+.footer__links a {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
 /* ============================================================
    7. FAQ PAGE
    ============================================================ */
@@ -781,6 +792,27 @@ ul {
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+.form__consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.form__consent input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+}
+
+.form__consent a,
+.terms__item a {
+  color: inherit;
+  text-decoration: underline;
 }
 
 .form__label {
