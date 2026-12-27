@@ -4,7 +4,15 @@
   <meta name="google-adsense-account" content="ca-pub-9566351207034073">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us</title>
+  <title>Doberman Parents: DNA Results and Pedigrees | Desert Dobermans</title>
+  <meta name="description" content="See the DNA test results, OFA listings and AKC pedigrees for the parents of our Doberman puppies, plus our AKC breeder certificates.">
+  <link rel="canonical" href="https://desertdobermans.com/about">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Desert Dobermans">
+  <meta property="og:title" content="Doberman Parents: DNA Results and Pedigrees | Desert Dobermans">
+  <meta property="og:description" content="See the DNA test results, OFA listings and AKC pedigrees for the parents of our Doberman puppies, plus our AKC breeder certificates.">
+  <meta property="og:url" content="https://desertdobermans.com/about">
+  <meta property="og:image" content="https://desertdobermans.com/Settings/Cover.jpg">
   <link rel="icon" href="Settings/Logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +22,7 @@
 <body>
 
 <section class="hero hero--short" id="top">
-  <img class="hero__img" src="Settings/Cover.jpg" alt="Cover" />
+  <img class="hero__img" src="Settings/Cover.jpg" alt="Drawing of a black and rust Doberman in the Arizona desert" width="818" height="371" fetchpriority="high" />
   <div class="hero__content">
     <h1 class="hero__title">About Us</h1>
   </div>
@@ -58,7 +66,7 @@
       for (const item of sec.cards) {
         const card = document.createElement('div'); card.className = 'about__card';
         const icon = document.createElement('img'); icon.className = 'about__icon';
-        icon.src = iconMap[item.org] || ''; icon.alt = item.org; icon.loading = 'lazy'; icon.decoding = 'async';
+        icon.src = iconMap[item.org] || ''; icon.alt = item.org + ' logo'; icon.loading = 'lazy'; icon.decoding = 'async';
         const btn = document.createElement('a'); btn.className = 'btn btn--secondary about__btn';
         btn.target = '_blank'; btn.rel = 'noopener noreferrer'; btn.href = item.link; btn.textContent = item.label;
         card.appendChild(icon); card.appendChild(btn); grid.appendChild(card);

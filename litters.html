@@ -4,7 +4,15 @@
   <meta name="google-adsense-account" content="ca-pub-9566351207034073">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Litters</title>
+  <title>Doberman Litters and Puppy Photos | Desert Dobermans</title>
+  <meta name="description" content="Photos of Doberman puppies from our litters since 2021, raised by Desert Dobermans in Arizona.">
+  <link rel="canonical" href="https://desertdobermans.com/litters">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Desert Dobermans">
+  <meta property="og:title" content="Doberman Litters and Puppy Photos | Desert Dobermans">
+  <meta property="og:description" content="Photos of Doberman puppies from our litters since 2021, raised by Desert Dobermans in Arizona.">
+  <meta property="og:url" content="https://desertdobermans.com/litters">
+  <meta property="og:image" content="https://desertdobermans.com/Settings/Cover.jpg">
   <link rel="icon" href="Settings/Logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +22,7 @@
 <body>
 
 <section class="hero hero--short" id="top">
-  <img class="hero__img" src="Settings/Cover.jpg" alt="Cover" />
+  <img class="hero__img" src="Settings/Cover.jpg" alt="Drawing of a black and rust Doberman in the Arizona desert" width="818" height="371" fetchpriority="high" />
   <div class="hero__content">
     <h1 class="hero__title">Our Litters</h1>
   </div>
@@ -38,13 +46,20 @@
     return litters;
   }
 
+  /* What each photo shows, for search engines and screen readers. Photos not listed get a general description. */
+  function describe(lit, name, descriptions) {
+    const known = (descriptions[lit.folder] || {})[name];
+    if (known) return known;
+    return 'Doberman puppy, ' + lit.title.charAt(0) + lit.title.slice(1).toLowerCase() + ' litter';
+  }
+
   async function loadImageManifest() {
     const r = await fetch('Settings/Litters/images.json');
     if (!r.ok) throw new Error(r.status);
     return r.json();
   }
 
-  async function renderLitters(litters, imageManifest) {
+  async function renderLitters(litters, imageManifest, descriptions) {
     const c = document.getElementById('littersContent');
     const frag = document.createDocumentFragment();
 
@@ -65,7 +80,7 @@
         for (let i = 0; i < imgs.length; i++) {
           const w = document.createElement('div'); w.className = 'litter__circle';
           const img = document.createElement('img');
-          img.src = imgs[i]; img.alt = lit.title + ' puppy ' + (i + 1);
+          img.src = imgs[i]; img.alt = describe(lit, imageManifest[lit.folder][i], descriptions);
           img.loading = 'lazy'; img.decoding = 'async';
           w.appendChild(img); grid.appendChild(w);
         }
@@ -80,9 +95,10 @@
   Promise.all([
     fetch('Settings/Litters/litters.txt')
       .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }),
-    loadImageManifest()
+    loadImageManifest(),
+    fetch('Settings/Litters/descriptions.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
   ])
-    .then(([litterText, imageManifest]) => renderLitters(parseLitters(litterText), imageManifest))
+    .then(([litterText, imageManifest, descriptions]) => renderLitters(parseLitters(litterText), imageManifest, descriptions))
     .catch(() => {
       document.getElementById('littersContent').innerHTML =
         '<p class="litter__fallback">We couldn\'t load litter photos right now. Please verify ' +

@@ -33,4 +33,4 @@ AKC: https://marketplace.akc.org/breeder/desertdobermans
 
 # ---------- FOOTER ----------
 
-FOOTER: Copyright © 2025 Desert Dobermans LLC, Phoenix, AZ — All Rights Reserved.
+FOOTER: Copyright © 2025 Desert Dobermans LLC — Serving Phoenix and all of Arizona — All Rights Reserved.

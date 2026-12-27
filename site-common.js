@@ -1,11 +1,10 @@
 /* site-common.js — Shared layout (navbar, social, footer) + page helpers */
 (() => {
-  /* --- Page reveal: body stays opacity:0 until content + assets are ready --- */
-  let _loadFired = false, _contentReady = false;
-  window.addEventListener('load', () => { _loadFired = true; _tryReveal(); });
+  /* --- Page reveal: body stays opacity:0 until the page's words are ready (pictures fill in after) --- */
+  let _contentReady = false;
 
   function _tryReveal() {
-    if (!_loadFired || !_contentReady) return;
+    if (!_contentReady) return;
     requestAnimationFrame(() => document.body.classList.add('loaded'));
   }
 

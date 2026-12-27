@@ -27,7 +27,7 @@ SECTION: Reservation Details
 ITEM: The deposit is non-refundable but with a few exceptions.
 ITEM: The deposit is refundable only if we are unable to provide any puppy from the current litter, irrespective of gender or color.
 ITEM: The deposit payment is applied toward the final purchase amount.
-ITEM: In the event that the puppy needs to be rehomed by us, only the deposit is refundable, not the full payment only if the puppy is 11 weeks or younger.
+ITEM: If you can no longer keep the puppy, it must be returned to us and we will rehome it. No refunds are given for a returned puppy, including the deposit.
 ITEM: Refunds when applicable only apply to dogs that aren't rehomed.
 
 SECTION: Rehoming within the Family
@@ -39,7 +39,7 @@ ITEM: Reservations are transferable to another individual or can be used for the
 ITEM: Reservations are refundable if pregnancy isn't confirmed within 6 months of when the deposit was accepted. If the litter has arrived then the deposit is refundable only if we are unable to provide any puppy from the current litter.
 
 SECTION: Health Guarantee Coverage
-ITEM: We provide one-week health coverage, which gives our clients the time to make a veterinary appointment to ensure their puppy is in great health. Veterinary will provide documentation of the health condition that wouldn't allow the puppy to live longer than 4 years or a heart condition. We will provide a full refund if we can't provide a different puppy in good health. If the client can't accept a different puppy in good health the deposit isn't refundable.
+ITEM: Included with every puppy: health coverage for 7 days from the date of delivery, which gives you time to have a licensed veterinarian examine your puppy. Under this 7-day coverage, a refund applies only if, within those 7 days, the puppy is diagnosed with Von Willebrand Disorder (VWD) or Dilated Cardiomyopathy (DCM) and a licensed veterinarian certifies that the puppy is not expected to live past five years of age. This 7-day coverage does not include refunds for other conditions, such as parvovirus, rabies, or worms and parasites, and it does not include a replacement puppy. It is separate from the optional two-year guarantee described below.
 ITEM: We also provide a full health guarantee at an additional cost of $1,000 and covers your puppy for two (2) years from the date of purchase. This includes coverage for expected death due to health conditions not caused by negligence. It does not cover parvo.
 
 SECTION: Doberman Adaptation Disclaimer

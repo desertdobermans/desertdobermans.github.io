@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contract</title>
+  <title>Puppy Purchase Agreement | Desert Dobermans</title>
+  <meta name="description" content="Read the Desert Dobermans puppy purchase agreement, including the health guarantee, before you reserve a puppy.">
+  <link rel="canonical" href="https://desertdobermans.com/contract">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Desert Dobermans">
+  <meta property="og:title" content="Puppy Purchase Agreement | Desert Dobermans">
+  <meta property="og:description" content="Read the Desert Dobermans puppy purchase agreement, including the health guarantee, before you reserve a puppy.">
+  <meta property="og:url" content="https://desertdobermans.com/contract">
+  <meta property="og:image" content="https://desertdobermans.com/Settings/Cover.jpg">
   <link rel="icon" href="Settings/Logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,7 +21,7 @@
 <body>
 
 <section class="hero hero--short" id="top">
-  <img class="hero__img" src="Settings/Cover.jpg" alt="Cover" />
+  <img class="hero__img" src="Settings/Cover.jpg" alt="Drawing of a black and rust Doberman in the Arizona desert" width="818" height="371" fetchpriority="high" />
   <div class="hero__content">
     <h1 class="hero__title" id="contractTitle">Puppy Purchase Agreement</h1>
   </div>
@@ -58,7 +66,7 @@
     .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
     .then(t => {
       const d = parseSections(t);
-      if (d.title) document.title = d.title + ' \u2014 Desert Dobermans';
+      if (d.title) document.title = d.title + ' | Desert Dobermans';
       renderSections(d, 'contractContent', { titleId: 'contractTitle', outroId: 'contractOutro', numbered: true });
     })
     .catch(() => {
